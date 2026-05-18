@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: condescending-akash-96d852d367-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: condescending-akash-96d852d367
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
